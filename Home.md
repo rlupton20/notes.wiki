@@ -6,6 +6,8 @@ Welcome to the notes wiki!
 [Client-side certificate authentication with nginx](http://nategood.com/client-side-certificate-authentication-in-ngi)
 
 ### Nix
+[Nix pills --- learn to use Nix](http://lethalman.blogspot.co.uk/2014/07/nix-pill-1-why-you-should-give-it-try.html)
+
 [Multi-user nix setup](https://gist.github.com/joepie91/043a51a7b70be5f50f1d)
 
 [Nix and Python](https://nixos.org/wiki/Python)
