@@ -14,3 +14,7 @@ Welcome to the notes wiki!
 
 [Nix and Python](https://nixos.org/wiki/Python)
 
+### Haskell
+#### Specialised
+[Haskell on mobile](https://github.com/abarbu/haskell-mobile)
+
