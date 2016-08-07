@@ -14,6 +14,8 @@ Welcome to the notes wiki!
 
 [Nix and Python](https://nixos.org/wiki/Python)
 
+[More nix jazz, but I want to read the stuff on stateless design also](https://www.domenkozar.com/2014/03/11/why-puppet-chef-ansible-arent-good-enough-and-we-can-do-better/)
+
 ### Haskell
 #### Specialised
 [Haskell on mobile](https://github.com/abarbu/haskell-mobile)
