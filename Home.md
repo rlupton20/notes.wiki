@@ -1,6 +1,6 @@
 Welcome to the notes wiki!
 
-### Random resources
+## Random resources
 
 ### Security
 [Client-side certificate authentication with nginx](http://nategood.com/client-side-certificate-authentication-in-ngi)
@@ -20,3 +20,5 @@ Welcome to the notes wiki!
 #### Specialised
 [Haskell on mobile](https://github.com/abarbu/haskell-mobile)
 
+### Systemd
+[Blog post on writing unit files](http://patrakov.blogspot.co.uk/2011/01/writing-systemd-service-files.html)
