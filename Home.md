@@ -17,6 +17,8 @@ Welcome to the notes wiki!
 [More nix jazz, but I want to read the stuff on stateless design also](https://www.domenkozar.com/2014/03/11/why-puppet-chef-ansible-arent-good-enough-and-we-can-do-better/)
 
 ### Haskell
+
+[Haskell is not for production and other tales](https://www.youtube.com/watch?v=mlTO510zO78&list=PL0EFdpy5mJqOt-I4d15SyrSeyto655MAD&index=4) Nice explanation by someone who works at facebook.
 #### Specialised
 [Haskell on mobile](https://github.com/abarbu/haskell-mobile)
 
