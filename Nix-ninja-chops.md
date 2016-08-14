@@ -10,7 +10,7 @@ The nix documentation is painful. Let's document here some things you might want
 
 ### Specify unstable packages
 
-If you want to get up more bleeding edge packages than are available in the stable repository, it's possible to specify multiple sources for nix derivations in a derivation file. The example below shows a possible `default.nix` which provides the unstable `docker-compose` package. It uses the builtins.fetchTarball function to grab a collection of nix derivations to use as the default value of `unstable`.
+If you want to get up more bleeding edge packages than are available in the stable repository, it's possible to specify multiple sources for nix derivations in a derivation file. The example below shows a possible `default.nix` which provides the unstable `docker-compose` package. It uses the builtins.fetchTarball function to grab a collection of nix derivations to use as the default value of `unstable`. One can think of this as a way to mix and match channels in a derivation.
 
 ```
 { pkgs ? import <nixpkgs> {}
