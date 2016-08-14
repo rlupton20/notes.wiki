@@ -7,6 +7,8 @@ Welcome to the notes wiki!
 
 [Securing a socket with keys](http://security.stackexchange.com/questions/44004/is-it-possible-to-use-a-gpg-or-ssh-key-for-web-based-authentication-in-a-secure)
 
+[Generating Leaf V3 certificates](http://stackoverflow.com/questions/18233835/creating-an-x509-v3-user-certificate-by-signing-csr)
+
 [commsec Haskell package](http://hackage.haskell.org/package/commsec) Looking like its probably outdated, but an interesting idea.
 
 ### Nix
