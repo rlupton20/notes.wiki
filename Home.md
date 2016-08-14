@@ -5,6 +5,8 @@ Welcome to the notes wiki!
 ### Security
 [Client-side certificate authentication with nginx](http://nategood.com/client-side-certificate-authentication-in-ngi)
 
+[commsec Haskell package](http://hackage.haskell.org/package/commsec) Looking like its probably outdated, but an interesting idea.
+
 ### Nix
 [Nix pills --- learn to use Nix](http://lethalman.blogspot.co.uk/2014/07/nix-pill-1-why-you-should-give-it-try.html)
 
