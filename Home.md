@@ -30,10 +30,10 @@ Welcome to the notes wiki!
 #### Specialised
 [Haskell on mobile](https://github.com/abarbu/haskell-mobile)
 
+### Systemd
+[Blog post on writing unit files](http://patrakov.blogspot.co.uk/2011/01/writing-systemd-service-files.html)
+
 ### Humour
 This picture just makes me laugh.
 
 ![Learning curves of Haskell concepts](http://i.imgur.com/TTBBeJs.jpg)
-
-### Systemd
-[Blog post on writing unit files](http://patrakov.blogspot.co.uk/2011/01/writing-systemd-service-files.html)
