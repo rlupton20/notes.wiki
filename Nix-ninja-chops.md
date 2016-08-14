@@ -6,4 +6,4 @@ The nix documentation is painful. Let's document here some things you might want
 ### Get a build environment from a nix package/expression
 
 * `nix-shell '<nixpkgs>' -A package` will get you a build environment for `package`, where `package` is from the normal nix package repository.
-* It's possible to write a `default.nix` file so that when `nix-shell` is executed in it's folder, it creates a build environment, but when `nix-build` is run, it builds the packages.
+* It's possible to write a `default.nix` file so that when `nix-shell` is executed in it's folder, it creates a build environment, but when `nix-build` is run, it builds the package. Will provide an example soon.
