@@ -5,6 +5,8 @@ Welcome to the notes wiki!
 ### Security
 [Client-side certificate authentication with nginx](http://nategood.com/client-side-certificate-authentication-in-ngi)
 
+[Securing a socket with keys](http://security.stackexchange.com/questions/44004/is-it-possible-to-use-a-gpg-or-ssh-key-for-web-based-authentication-in-a-secure)
+
 [commsec Haskell package](http://hackage.haskell.org/package/commsec) Looking like its probably outdated, but an interesting idea.
 
 ### Nix
