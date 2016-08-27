@@ -14,6 +14,8 @@ Welcome to the notes wiki!
 ### Nix
 [Nix pills --- learn to use Nix](http://lethalman.blogspot.co.uk/2014/07/nix-pill-1-why-you-should-give-it-try.html)
 
+[Explains how nix works](http://sandervanderburg.blogspot.co.uk/2013/09/managing-user-environments-with-nix.html)
+
 [Cheap docker containers with Nix](http://lethalman.blogspot.co.uk/2016/04/cheap-docker-images-with-nix_15.html)
 
 [Multi-user nix setup](https://gist.github.com/joepie91/043a51a7b70be5f50f1d)
