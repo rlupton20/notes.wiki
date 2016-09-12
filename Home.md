@@ -29,6 +29,10 @@ Welcome to the notes wiki!
 
 [I planned to read this; I have no idea if it's good](http://roaming-initiative.com/blog/posts/nixos)
 
+### NAT
+
+[pwnat](https://github.com/samyk/pwnat)
+
 ### Haskell
 
 [Haskell is not for production and other tales](https://www.youtube.com/watch?v=mlTO510zO78&list=PL0EFdpy5mJqOt-I4d15SyrSeyto655MAD&index=4) Nice explanation by someone who works at facebook.
