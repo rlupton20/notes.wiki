@@ -14,6 +14,8 @@ Welcome to the notes wiki!
 ### Docker
 [Give docker containers L2 connectivity](http://stackoverflow.com/questions/35742807/docker-1-10-containers-ip-in-lan)
 
+[Run Docker containers properly from systemd](https://github.com/ibuildthecloud/systemd-docker)
+
 ### Nix
 [Nix pills --- learn to use Nix](http://lethalman.blogspot.co.uk/2014/07/nix-pill-1-why-you-should-give-it-try.html)
 
