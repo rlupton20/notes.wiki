@@ -16,6 +16,9 @@ Welcome to the notes wiki!
 
 [Run Docker containers properly from systemd](https://github.com/ibuildthecloud/systemd-docker)
 
+### Kubernetes
+[Automatic Lets Encrypt cert renewal](https://blog.jetstack.io/blog/kube-lego/)
+
 ### Nix
 [Nix pills --- learn to use Nix](http://lethalman.blogspot.co.uk/2014/07/nix-pill-1-why-you-should-give-it-try.html)
 
