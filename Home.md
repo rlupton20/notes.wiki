@@ -44,6 +44,8 @@ Welcome to the notes wiki!
 #### Specialised
 [Haskell on mobile](https://github.com/abarbu/haskell-mobile)
 
+[Low level Haskell optimization](https://www.youtube.com/watch?v=McFNkLPTOSY)
+
 ### Systemd
 [Blog post on writing unit files](http://patrakov.blogspot.co.uk/2011/01/writing-systemd-service-files.html)
 
