@@ -34,6 +34,8 @@ Welcome to the notes wiki!
 
 [I planned to read this; I have no idea if it's good](http://roaming-initiative.com/blog/posts/nixos)
 
+[Nix expression language](https://medium.com/@MrJamesFisher/nix-by-example-a0063a1a4c55#.dast879d4)
+
 ### NAT
 
 [pwnat](https://github.com/samyk/pwnat)
