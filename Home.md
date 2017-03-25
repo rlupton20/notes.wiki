@@ -36,6 +36,11 @@ Welcome to the notes wiki!
 
 [Nix expression language](https://medium.com/@MrJamesFisher/nix-by-example-a0063a1a4c55#.dast879d4)
 
+[Package pinning and auto-updates](https://garbas.si/2016/updating-your-nix-sources.html)
+
+### Nix at firefox
+[Release engineering repo](https://github.com/mozilla-releng/services)
+
 ### NAT
 
 [pwnat](https://github.com/samyk/pwnat)
